@@ -705,7 +705,7 @@
 
  @media (max-width: 480px) {
      header {
-         padding: 110px 15px 90px;
+         padding: 85px 15px 90px;
      }
 
      .larg-nav {
@@ -726,7 +726,7 @@
      }
 
      .header-text h1 {
-         font-size: 38px;
+         font-size: 35px;
      }
 
      .header-text {
