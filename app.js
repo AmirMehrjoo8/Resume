@@ -33,3 +33,18 @@ document.addEventListener('click', (e) => {
         dropdownMenu.classList.remove('open');
     }
 });
+
+
+if("serviceWorker" in navigator){
+    navigator.serviceWorker.register("sw.js")
+
+    .then(function (registration){
+        console.log("ثبت Service Worker موفق بود");
+    })
+
+    .catch(function(error){
+        console.log("خطا در ثبت Service Worker: ", error);
+    });
+}else{
+    console.log("مرورگر از Service Worker پشتیبانی نمیکند.");
+}
